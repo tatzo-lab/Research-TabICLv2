@@ -1,0 +1,11 @@
+# Intel Mac。記事の測定に使ったバージョン
+# torch 2.2.2は、PyPIにあるIntel Mac向けの最後のバージョンで、NumPy 1.x用にビルドされている
+tabicl==2.2.0
+torch==2.2.2
+scikit-learn==1.9.1
+pandas==3.0.5
+numpy==1.26.4
+pydantic==2.13.5
+matplotlib==3.11.2
+huggingface-hub==2.8.0
+psutil==7.2.2
